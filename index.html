@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Profile card</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <article data-testid="test-profile-card">
+      <div class="div-one">
+          
+          <div class="flex-settings">
+              <figure>
+                  <img src="./backg.jpg" class="profile-pics" alt="profile-photo" data-testid="test-user-avatar" />
+                  <!-- <figcaption>This is the Avatar of Ola Nehemiah</figcaption> -->
+                </figure>            
+                <p data-testid="test-user-time" class="current-time">10:45PM </p>
+                
+          </div>
+
+          <div>
+              <h2 data-testid="test-user-name" class="fullname" aria-label="Ola-Nehemiah is my name.">
+              OLA NEHEMIAH DOLAPO</h2>
+            </h2>
+            
+            <p class="bio" data-testid="test-user-bio">
+                Ola Nehemiah is a creative and detail-oriented graphic designer and computer science student who blends design artistry with strong technical skills. Guided by the values of functionality, simplicity, and creativity, Ola approaches every project with the goal of producing designs that are both visually compelling and meaningful in purpose. With a growing interest in front-end web development, Ola has built interactive projects such as the Simon game using JavaScript and continues to refine user experience through thoughtful interface design.
+He is steadily building a professional identity as a designer-developer dedicated to crafting digital experiences that connect aesthetics with usability.
+            </p>
+        </div>
+      </div>
+
+      <div class="hobbies_dislikes">
+          <section data-testid="test-user-hobbies">
+            <h3>Hobbies</h3>
+            <ul>
+              <li>Reading</li>
+              <li>Traveling</li>
+              <li>Coding</li>
+            </ul>
+          </section>
+          <section data-testid="test-user-dislikes">
+            <h3>Dislikes</h3>
+            <ul>
+              <li>Spicy food</li>
+              <li>Long meetings</li>
+              <li>Traffic jams</li>
+            </ul>
+          </section>
+      </div>
+
+      
+      <nav data-testid="test-user-social-links">
+        <a href="https://www.linkedin.com/in/nehemiah-ola/" target="_blank" aria-label="Link to LinkedIn profile">
+          <img src="./linkedIn.png" alt="LinkedIn logo" />
+        </a>
+        <a href="https://www.instagram.com/nehhygraphix/" target="_blank" aria-label="Link to Instagram profile">
+          <img src="./insta.jpg" alt="Instagram logo" />
+        </a>
+        <a href="https://wa.me/message/4L22HXM76GZ3H1" target="_blank" aria-label="Link to Whatsapp profile">
+          <img src="./whatsapp.jpg" alt="Whatsapp logo" />
+        </a>
+      </nav>
+    </article>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
